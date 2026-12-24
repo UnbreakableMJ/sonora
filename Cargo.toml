@@ -12,7 +12,7 @@ repository = "https://github.com/sonorahq/sonora"
 [workspace.dependencies]
 # The crates every Sonora app shares, all at one revision of sonorahq/sonora-core. Move them together.
 agent = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
-anghami = { path = "../sonora-core/crates/anghami" }
+anghami = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
 apple = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
 archive = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
 artwork = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
@@ -299,30 +299,30 @@ opt-level = 3
 [profile.dev.package.realfft]
 opt-level = 3
 
-# Temporary: builds against the sonora-core checkout beside this repository, which is where the
-# Anghami provider is. Goes, with the path above, once the pins name a revision that has it.
+# Temporary: builds against the fork of sonora-core that has the Anghami provider. All of these name
+# one commit, as `anghami` above does. Goes once the pins above name a revision that has it.
 [patch."https://github.com/sonorahq/sonora-core"]
-agent = { path = "../sonora-core/crates/agent" }
-apple = { path = "../sonora-core/crates/apple" }
-archive = { path = "../sonora-core/crates/archive" }
-artwork = { path = "../sonora-core/crates/artwork" }
-deezer = { path = "../sonora-core/crates/deezer" }
-jellyfin = { path = "../sonora-core/crates/jellyfin" }
-local = { path = "../sonora-core/crates/local" }
-logic = { path = "../sonora-core/crates/logic" }
-lyrics = { path = "../sonora-core/crates/lyrics" }
-lyric-sources = { path = "../sonora-core/crates/lyric-sources" }
-music = { path = "../sonora-core/crates/music" }
-plex = { path = "../sonora-core/crates/plex" }
-rooms = { path = "../sonora-core/crates/rooms" }
-scrobble = { path = "../sonora-core/crates/scrobble" }
-soloist = { path = "../sonora-core/crates/soloist" }
-soundcloud = { path = "../sonora-core/crates/soundcloud" }
-spotify = { path = "../sonora-core/crates/spotify" }
-storage = { path = "../sonora-core/crates/storage" }
-subsonic = { path = "../sonora-core/crates/subsonic" }
-tidal = { path = "../sonora-core/crates/tidal" }
-youtube = { path = "../sonora-core/crates/youtube" }
+agent = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+apple = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+archive = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+artwork = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+deezer = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+jellyfin = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+local = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+logic = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+lyrics = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+lyric-sources = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+music = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+plex = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+rooms = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+scrobble = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+soloist = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+soundcloud = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+spotify = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+storage = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+subsonic = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+tidal = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
+youtube = { git = "https://github.com/UnbreakableMJ/sonora-core", rev = "4bb4fa115a087dfd4de784ecd5a6d7a99e9a4ebf" }
 
 [profile.dev.package.rustfft]
 opt-level = 3
