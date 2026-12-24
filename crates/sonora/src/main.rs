@@ -149,7 +149,7 @@ fn main() -> ExitCode {
             spotify::SpotifyProvider::from_env()
                 .with_browser_confirmation(|| i18n::t!("login-browser-confirmed").to_string()),
         );
-        let providers: Vec<Arc<dyn music::MusicProvider>> = vec![
+        let mut providers: Vec<Arc<dyn music::MusicProvider>> = vec![
             Arc::new(youtube::YouTubeProvider::new()),
             spotify.clone(),
             Arc::new(apple::AppleProvider::new()),
@@ -160,6 +160,10 @@ fn main() -> ExitCode {
             Arc::new(subsonic::SubsonicProvider::new()),
             Arc::new(soundcloud::SoundCloudProvider::new()),
         ];
+        // Offered only where a client id is configured, since Anghami issues none to Sonora yet.
+        if let Some(anghami) = anghami::AnghamiProvider::from_env() {
+            providers.push(Arc::new(anghami));
+        }
         let local_provider: Arc<dyn music::MusicProvider> = Arc::new(local::LocalProvider::new(
             dirs::cache_dir()
                 .unwrap_or_else(std::env::temp_dir)

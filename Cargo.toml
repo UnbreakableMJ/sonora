@@ -12,6 +12,7 @@ repository = "https://github.com/sonorahq/sonora"
 [workspace.dependencies]
 # The crates every Sonora app shares, all at one revision of sonorahq/sonora-core. Move them together.
 agent = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
+anghami = { path = "../sonora-core/crates/anghami" }
 apple = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
 archive = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
 artwork = { git = "https://github.com/sonorahq/sonora-core", rev = "b038fa28c8150ae477092366c02ddb452b54389a" }
@@ -297,6 +298,31 @@ opt-level = 3
 
 [profile.dev.package.realfft]
 opt-level = 3
+
+# Temporary: builds against the sonora-core checkout beside this repository, which is where the
+# Anghami provider is. Goes, with the path above, once the pins name a revision that has it.
+[patch."https://github.com/sonorahq/sonora-core"]
+agent = { path = "../sonora-core/crates/agent" }
+apple = { path = "../sonora-core/crates/apple" }
+archive = { path = "../sonora-core/crates/archive" }
+artwork = { path = "../sonora-core/crates/artwork" }
+deezer = { path = "../sonora-core/crates/deezer" }
+jellyfin = { path = "../sonora-core/crates/jellyfin" }
+local = { path = "../sonora-core/crates/local" }
+logic = { path = "../sonora-core/crates/logic" }
+lyrics = { path = "../sonora-core/crates/lyrics" }
+lyric-sources = { path = "../sonora-core/crates/lyric-sources" }
+music = { path = "../sonora-core/crates/music" }
+plex = { path = "../sonora-core/crates/plex" }
+rooms = { path = "../sonora-core/crates/rooms" }
+scrobble = { path = "../sonora-core/crates/scrobble" }
+soloist = { path = "../sonora-core/crates/soloist" }
+soundcloud = { path = "../sonora-core/crates/soundcloud" }
+spotify = { path = "../sonora-core/crates/spotify" }
+storage = { path = "../sonora-core/crates/storage" }
+subsonic = { path = "../sonora-core/crates/subsonic" }
+tidal = { path = "../sonora-core/crates/tidal" }
+youtube = { path = "../sonora-core/crates/youtube" }
 
 [profile.dev.package.rustfft]
 opt-level = 3
